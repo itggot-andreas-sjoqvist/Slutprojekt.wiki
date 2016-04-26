@@ -49,3 +49,13 @@ Varje kväll ser han över sin egen och gruppens planering inför morgondagen sa
 Han kontrollerar vad som finns kvar i gruppens gemensamma ToDo-lista för den gångna dagen, vilket alla i gruppen kan göra. Om det finns något kvar kan han flytta det till nästa dag med ett knapptryck. Om han gör detta får de ansvariga för uppgiften en notis om detta i sin inbox på tjänsten. 
 Han kollar också sin egen ToDo-lista för den gångna dagen och ser om något finns kvar, vilket det inte gör efter att han tömt dagens lista och spikat morgondagens. 
 I hans personliga lista för morgondagen står både det som bara han själv behöver veta och det som han står ansvarig för i grupplistan.  
+
+## Mockup och test
+
+[Mockup-länk till Drive](https://drive.google.com/open?id=1FeDgQ8sPeRQ-5QygKpi2NIg4qVC6u6aV-gxucWQ0qWQ)
+[Test på Youtube](https://youtu.be/Sg9bbvjg-M4)
+
+# Implementering
+## ER-diagram
+[Länk till Drive](https://drive.google.com/open?id=0B76a7S8bfTdeV25Wc2JzeWhFMnc)
+
