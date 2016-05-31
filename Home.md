@@ -58,5 +58,5 @@ I hans personliga lista för morgondagen står både det som bara han själv beh
 
 # Implementering
 ## ER-diagram
-[Länk till Drive](https://drive.google.com/open?id=0B76a7S8bfTdeV25Wc2JzeWhFMnc)
+[Länk till Drive](https://docs.google.com/a/itggot.se/document/d/11VFjc95AjvqVDH1d2FX4O2L2t0i8wbQpIxxplAzgveg/edit?usp=sharing)
 
