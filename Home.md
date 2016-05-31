@@ -60,3 +60,11 @@ I hans personliga lista för morgondagen står både det som bara han själv beh
 ## ER-diagram
 [Länk till Drive](https://docs.google.com/a/itggot.se/document/d/11VFjc95AjvqVDH1d2FX4O2L2t0i8wbQpIxxplAzgveg/edit?usp=sharing)
 
+## Beskrivning av hemsidan och dess funktioner
+Syftet är som sagt att hålla reda på vad som göras skall i den närmsta framtiden. 
+Man kan se både alla sina uppgifter och dem som skall göras idag i tjänsten. Man skapar uppgifter med bl.a beskrivning och datum så man har den infon man behöver. Om man vill dela en uppgift med någon i sin närhet som till exempel ett barn med sina föräldrar går det lätt att göra genom att trycka på en knapp vid den aktuella uppgiften och sedan skriva in mailadressen för den som man vill dela med.
+
+Man delar även upp uppgifterna i olika kategorier för att lättare kunna skilja på olika saker. T ex jobb och skola som i ett av scenariorna.
+
+Uppgifterna kan även raderas med ett knapptryck när dem är avklarade.
+
