@@ -50,6 +50,25 @@ Han kontrollerar vad som finns kvar i gruppens gemensamma ToDo-lista för den g�
 Han kollar också sin egen ToDo-lista för den gångna dagen och ser om något finns kvar, vilket det inte gör efter att han tömt dagens lista och spikat morgondagens. 
 I hans personliga lista för morgondagen står både det som bara han själv behöver veta och det som han står ansvarig för i grupplistan.  
 
+# Reviderade scenarion
+
+## Komma igång med tjänsten -reviderad
+Elin är två månader in i sina högskolestudier. Första tentaveckan kommer närmare och närmare. Hon har insett att måste göra något åt avsaknaden av studieteknik om hon ska lyckas hänga med i studierna. 
+Hon använder sin favoritsökmotor för att hitta något som kan hjälpa henne. Hon ser att en tekniktidning gett bra betyg till tjänsten och bestämmer sig för att prova den. Hon klickar sig in på startsidan för ToDo-listan. På denna möts hon av ett login/registera-formulär, och hon registrerar sig och loggar sedan in med sina uppgifter. Hon kommer till en översiktsvyn för tjänsten. 
+
+## Strukturera plugget -reviderad
+När hon väl bekantat sig med tjänsten vill hon använda den för att få ordning på sitt pluggande.
+Hon bestämmer sig för att skapa en planering för nästkommande vecka. Hon klickar på “Create”, en knapp i navigationen på toppen av sidan. Hon trycker på kategorifliken och skapar en kategori som heter "Skola". Sedan trycker hon på uppgiftsfliken och skriver in rubrik, beskrivning, datum, tid samt vilken kategori den tillhör och trycker på knappen "Create assignment". Hon upprepar denna process till hela veckan är planerad.
+
+## Koll på läget -reviderad
+Anders har använt tjänsten flitigt i ett år och har det mesta av sin planering i den. Just nu är han inne i en hektisk period med ett stort projekt som är i sin slutfas. Han och hans närmsta medarbetare har alla tjänsten och kan dela sina uppgifter med varandra genom att bjuda in dem andra att se den egna planeringen.
+Varje kväll ser han över alla uppgifter som har delats med honom eller han skapat själv inför morgondagen samt om dagens uppgifter slutfördes, alltså om dem finns kvar. 
+Han kollar också sin egen ToDo-lista för den gångna dagen och ser om något finns kvar, vilket det inte gör efter att han tömt dagens lista och spikat morgondagens. 
+
+### kommentar på revideringarna:
+Jag ser nu att min initiala plan var alldeles för avancerad och inte väl anpassad till nivån denna kurs ligger på. Därför är revideringarna stora och många funktioner har tagits bort. Förenklingen kan även ses i mockupsen samt ER-Diagrammet nedan. 
+
+
 ## Mockup och test
 
 [Mockup-länk till Drive](https://drive.google.com/open?id=1FeDgQ8sPeRQ-5QygKpi2NIg4qVC6u6aV-gxucWQ0qWQ)
